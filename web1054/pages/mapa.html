@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            margin: 20px;
+            color: #6e6b6b;
+        }
+
+        #map {
+            height: 400px;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+
+        /* Estilo para el header del contenedor */
+        .page-header {
+            background-color: #ee9f28;
+            color: #ffffff; /* Color blanco */
+            padding-top: 15px;
+            padding-bottom: 15px;
+        
+            text-align: left;
+            font-size: 18px;
+        }
+        .details {
+            display: flex; /* Asegura que los elementos se alineen en bloque */
+            flex-direction: column; /* Fuerza que los elementos estén en columna */
+            align-items: flex-start; /* Alinea el contenido estrictamente a la izquierda */
+            margin: 0; /* Elimina márgenes extra */
+            padding-left: 10px; /* Elimina paddings extra */
+        }
+        .details p {
+            font-size: 20px;
+            align-items: left;
+            padding-left: 10; /* Letra pequeña para detalles */
+        }
+        h1 {
+            font-size: 64px;
+             /* Reducir tamaño de subtítulos */
+        }
+        h2 {
+            font-size: 40px;
+            padding-left: 50px; /* Reducir tamaño de subtítulos */
+        }
+        /* Estilo para el nombre del detalle */
+
+    </style>
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <header id="mapa" class="page-header">
+        <h2>Detalles del Lugar</h2>
+    </header>
+
+    <section id="detalle-mapa" class="padded">
+            <div class="details">
+                <p><strong>Nombre:</strong> <span id="nombre"></span></p>
+                <p><strong>Descripción:</strong> <span id="descripcion"></span></p>
+                <p><strong>Latitud:</strong> <span id="latitud"></span></p>
+                <p><strong>Longitud:</strong> <span id="longitud"></span></p>
+        </div>
+
+        <h2>Ubicación en el Mapa</h2>
+        <div id="map"></div>
+    </section>
+
+</body>
+</html>
